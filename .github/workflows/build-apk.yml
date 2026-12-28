@@ -1,5 +1,5 @@
 
-name: Build APK
+name: Build APKQuand
 on:
   push:
     tags:
